@@ -126,7 +126,7 @@ DeclareOperation("OrbitalGraph", [IsPermGroup, IsHomogeneousList, IsPosInt]);
 #!   a specific base pair,
 #!   then this attribute stores that value.
 #!
-#!   Otherwise, is <A>D</A> is an orbital graph of a group, then this attribute
+#!   Otherwise, if <A>D</A> is an orbital graph of a group, then this attribute
 #!   stores the least edge of <A>D</A>,
 #!   i.e. `Minimum(DigraphEdges(<A>D</A>))`;
 #!   see <Ref Attr="DigraphEdges" BookName="Digraphs" Style="Number"/>.

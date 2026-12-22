@@ -7,7 +7,7 @@
 
 #! @Chapter Visualising orbital graphs
 
-#! @Section Visualing an orbital graph via the DOT format
+#! @Section Visualising an orbital graph via the DOT format
 
 #! @Arguments D
 #! @Returns A string
